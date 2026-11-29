@@ -4,632 +4,191 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fatema Akhter Koli | Flutter Developer</title>
-<meta name="description" content="Fatema Akhter Koli — Flutter Developer & Software Engineer with 3.8+ years of experience building scalable, production-grade Android & iOS applications.">
+<meta name="description" content="Fatema Akhter Koli — Flutter Developer & Software Engineer with nearly 5 years of experience building scalable, production-grade Android & iOS applications.">
 <meta property="og:title" content="Fatema Akhter Koli | Flutter Developer">
-<meta property="og:description" content="Flutter Developer & Software Engineer with 3.8+ years of experience building scalable, production-grade Android & iOS applications.">
+<meta property="og:description" content="Flutter Developer & Software Engineer with nearly 5 years of experience building scalable, production-grade Android & iOS applications.">
 <meta property="og:type" content="website">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
-
 :root{
-  --ink:#1A1420;
-  --surface:#231A2C;
-  --surface-2:#2D2138;
-  --line:#3D2F49;
-  --mint:#E8A0BD;
-  --coral:#E3B778;
-  --text:#F5EFEF;
-  --muted:#B0A0B8;
-  --radius-s:10px;
-  --radius-m:18px;
-  --radius-l:28px;
+  --ink:#1A1420;--surface:#231A2C;--surface-2:#2D2138;--line:#3D2F49;
+  --mint:#E8A0BD;--coral:#E3B778;--text:#F5EFEF;--muted:#B0A0B8;
+  --radius-s:10px;--radius-m:18px;--radius-l:28px;
 }
-
 *{ box-sizing:border-box; }
-
 html{ scroll-behavior:smooth; }
-
-body{
-  margin:0;
-  background:var(--ink);
-  color:var(--text);
-  font-family:'Inter',sans-serif;
-  font-size:16px;
-  line-height:1.6;
-}
-
-h1,h2,h3,h4{
-  font-family:'Space Grotesk',sans-serif;
-  margin:0;
-  font-weight:600;
-  letter-spacing:-0.01em;
-}
-
+body{margin:0;background:var(--ink);color:var(--text);font-family:'Inter',sans-serif;font-size:16px;line-height:1.6;}
+h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;margin:0;font-weight:600;letter-spacing:-0.01em;}
 p{ margin:0; }
-
 a{ color:inherit; }
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
 
-.wrap{
-  max-width:1180px;
-  margin:0 auto;
-  padding:0 32px;
-}
-
-/* ===== NAV ===== */
-
-nav{
-  position:sticky; top:0; z-index:100;
-  background:rgba(10,14,26,0.85);
-  backdrop-filter:blur(12px);
-  border-bottom:1px solid var(--line);
-}
-
-nav .wrap{
-  display:flex; align-items:center; justify-content:space-between;
-  padding-top:18px; padding-bottom:18px;
-}
-
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:rgba(10,14,26,0.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px;}
 .brand{ font-size:18px; font-weight:600; }
-
 .menu{ display:flex; gap:28px; }
-
-.menu a{
-  text-decoration:none;
-  color:var(--muted);
-  font-size:14px;
-  font-weight:500;
-  transition:color .2s;
-}
-
+.menu a{text-decoration:none;color:var(--muted);font-size:14px;font-weight:500;transition:color .2s;}
 .menu a:hover{ color:var(--text); }
 
-/* ===== HERO ===== */
-
-.hero{
-  padding:96px 0 72px;
-}
-
-.hero .wrap{
-  display:grid;
-  grid-template-columns:1.05fr 0.95fr;
-  gap:56px;
-  align-items:center;
-}
-
-.eyebrow-role{
-  color:var(--mint);
-  font-size:15px;
-  font-weight:500;
-  margin-bottom:14px;
-}
-
-.hero h1{
-  font-size:52px;
-  line-height:1.08;
-  margin-bottom:20px;
-}
-
-.hero p.pitch{
-  color:var(--muted);
-  font-size:17px;
-  max-width:460px;
-  margin-bottom:32px;
-}
-
+/* HERO */
+.hero{ padding:96px 0 72px; }
+.hero .wrap{display:grid;grid-template-columns:1.05fr 0.95fr;gap:56px;align-items:center;}
+.eyebrow-role{color:var(--mint);font-size:15px;font-weight:500;margin-bottom:14px;}
+.hero h1{ font-size:52px; line-height:1.08; margin-bottom:20px; }
+.hero p.pitch{color:var(--muted);font-size:17px;max-width:460px;margin-bottom:32px;}
 .cta-row{ display:flex; gap:14px; flex-wrap:wrap; margin-bottom:36px; }
-
-.btn{
-  display:inline-block;
-  padding:13px 26px;
-  border-radius:999px;
-  font-size:14px;
-  font-weight:600;
-  text-decoration:none;
-  transition:transform .2s, background .2s;
-}
-
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;transition:transform .2s, background .2s;}
 .btn.primary{ background:var(--mint); color:#2A1522; }
 .btn.primary:hover{ background:#EDB4CC; transform:translateY(-2px); }
-
-.btn.ghost{
-  border:1px solid var(--line);
-  color:var(--text);
-}
+.btn.ghost{ border:1px solid var(--line); color:var(--text); }
 .btn.ghost:hover{ border-color:var(--mint); color:var(--mint); transform:translateY(-2px); }
-
 .social-row{ display:flex; gap:18px; flex-wrap:wrap; }
-
-.social-row a{
-  font-size:13px;
-  color:var(--muted);
-  text-decoration:none;
-  border-bottom:1px solid transparent;
-  padding-bottom:2px;
-  transition:.2s;
-}
+.social-row a{font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px;transition:.2s;}
 .social-row a:hover{ color:var(--text); border-color:var(--mint); }
-
-/* Phone mockup - hero */
-
 .phone-stage{ position:relative; display:flex; justify-content:center; }
-
-.phone{
-  width:260px;
-  height:520px;
-  background:var(--surface);
-  border:8px solid #14101A;
-  border-radius:42px;
-  box-shadow:0 30px 80px rgba(0,0,0,0.55);
-  position:relative;
-  overflow:hidden;
-}
-
-.phone::before{
-  content:"";
-  position:absolute;
-  top:14px; left:50%;
-  transform:translateX(-50%);
-  width:70px; height:8px;
-  background:#14101A;
-  border-radius:6px;
-  z-index:3;
-}
-
-.phone img{
-  width:100%; height:100%;
-  object-fit:cover;
-  display:block;
-  filter:saturate(1.05);
-}
-
-.chip{
-  position:absolute;
-  background:var(--surface-2);
-  border:1px solid var(--line);
-  border-radius:16px;
-  padding:12px 16px;
-  box-shadow:0 12px 30px rgba(0,0,0,0.4);
-  min-width:150px;
-  animation:float 5s ease-in-out infinite;
-}
-
-.chip .num{
-  font-family:'Space Grotesk',sans-serif;
-  font-size:22px;
-  font-weight:700;
-  color:var(--mint);
-}
-
+.phone{width:260px;height:520px;background:var(--surface);border:8px solid #14101A;border-radius:42px;box-shadow:0 30px 80px rgba(0,0,0,0.55);position:relative;overflow:hidden;}
+.phone::before{content:"";position:absolute;top:14px;left:50%;transform:translateX(-50%);width:70px;height:8px;background:#14101A;border-radius:6px;z-index:3;}
+.phone img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.05);}
+.chip{position:absolute;background:var(--surface-2);border:1px solid var(--line);border-radius:16px;padding:12px 16px;box-shadow:0 12px 30px rgba(0,0,0,0.4);min-width:150px;animation:float 5s ease-in-out infinite;}
+.chip .num{font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;color:var(--mint);}
 .chip .label{ font-size:12px; color:var(--muted); }
-
 .chip.c1{ top:-18px; left:-38px; animation-delay:0s; }
 .chip.c2{ bottom:64px; right:-46px; animation-delay:.6s; }
 .chip.c3{ bottom:-16px; left:-18px; animation-delay:1.2s; }
-
 .chip.c2 .num{ color:var(--coral); }
+@keyframes float{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-8px); } }
+@media (prefers-reduced-motion: reduce){ .chip{ animation:none; } }
+@media (max-width:980px){ .hero .wrap{ grid-template-columns:1fr; } .hero h1{ font-size:40px; } .phone-stage{ margin-top:20px; } }
+@media (max-width:480px){ .hero{ padding:56px 0 40px; } .hero h1{ font-size:32px; } .phone{ width:220px; height:440px; } .wrap{padding:0 18px;} .menu{gap:14px;} }
 
-@keyframes float{
-  0%,100%{ transform:translateY(0); }
-  50%{ transform:translateY(-8px); }
-}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px;}
+.hero-tags span{font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;padding:6px 16px;border-radius:999px;border:1px solid var(--mint);color:var(--mint);background:rgba(232,160,189,0.08);}
 
-@media (prefers-reduced-motion: reduce){
-  .chip{ animation:none; }
-}
-
-@media (max-width:980px){
-  .hero .wrap{ grid-template-columns:1fr; }
-  .hero h1{ font-size:40px; }
-  .phone-stage{ margin-top:20px; }
-}
-
-@media (max-width:480px){
-  .hero{ padding:56px 0 40px; }
-  .hero h1{ font-size:32px; }
-  .phone{ width:220px; height:440px; }
-}
-
-/* ===== SECTION HEADS ===== */
-
+/* SECTIONS */
 .section{ padding:80px 0; border-top:1px solid var(--line); }
-
-.section-light{
-  background:#FBF3F6;
-  --surface:#FFFFFF;
-  --surface-2:#F7EAF0;
-  --line:#EBD9E2;
-  --text:#2A1A22;
-  --muted:#8A7480;
-  color:var(--text);
-}
-
-.section-light .exp-body p,
-.section-light .about-grid p,
-.section-light .review-card p{ color:#3A2530; }
-
+.section-light{background:#FBF3F6;--surface:#FFFFFF;--surface-2:#F7EAF0;--line:#EBD9E2;--text:#2A1A22;--muted:#8A7480;color:var(--text);}
+.section-light .exp-body p,.section-light .about-grid p,.section-light .review-card p{ color:#3A2530; }
 .section-head{ margin-bottom:40px; max-width:560px; }
-
 .section-head h2{ font-size:30px; margin-bottom:10px; }
-
 .section-head p{ color:var(--muted); font-size:15px; }
 
-/* ===== ABOUT ===== */
-
-.about-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:60px;
-  align-items:start;
-}
-
-.about-grid p{
-  color:#E4D8E0;
-  margin-bottom:16px;
-  max-width:520px;
-}
-
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;}
+.about-grid p{color:#E4D8E0;margin-bottom:16px;max-width:520px;}
 .about-grid strong{ color:var(--mint); }
-
 .stat-list{ display:flex; flex-direction:column; gap:22px; }
-
-.stat-row{
-  display:flex; align-items:baseline; gap:16px;
-  border-bottom:1px solid var(--line);
-  padding-bottom:18px;
-}
-
-.stat-row .num{
-  font-family:'Space Grotesk',sans-serif;
-  font-size:34px; font-weight:700; color:var(--mint);
-  min-width:76px;
-}
-
+.stat-row{display:flex;align-items:baseline;gap:16px;border-bottom:1px solid var(--line);padding-bottom:18px;}
+.stat-row .num{font-family:'Space Grotesk',sans-serif;font-size:34px;font-weight:700;color:var(--mint);min-width:76px;}
 .stat-row .label{ color:var(--muted); font-size:14px; }
-
 .section-light .stat-row .label{ color:#8A7480; }
+@media (max-width:860px){ .about-grid{ grid-template-columns:1fr; } }
 
-@media (max-width:860px){
-  .about-grid{ grid-template-columns:1fr; }
-}
-
-/* ===== EXPERIENCE ===== */
-
-.exp-item{
-  display:grid;
-  grid-template-columns:220px 1fr;
-  gap:32px;
-  padding:32px 0;
-  border-top:1px solid var(--line);
-}
-
+/* EXPERIENCE */
+.exp-item{display:grid;grid-template-columns:220px 1fr;gap:32px;padding:32px 0;border-top:1px solid var(--line);}
 .exp-item:first-of-type{ border-top:none; }
-
 .exp-meta h3{ font-size:19px; margin-bottom:4px; }
 .exp-meta h4{ font-size:14px; font-weight:500; color:var(--mint); margin-bottom:8px; }
 .exp-meta span{ font-size:13px; color:var(--muted); }
-
 .exp-body p{ color:#E4D8E0; margin-bottom:14px; }
-
 .exp-body ul{ margin:0; padding-left:20px; color:var(--muted); }
 .exp-body li{ margin-bottom:8px; line-height:1.55; }
 .exp-body li::marker{ color:var(--mint); }
+@media (max-width:760px){ .exp-item{ grid-template-columns:1fr; gap:12px; } }
 
-@media (max-width:760px){
-  .exp-item{ grid-template-columns:1fr; gap:12px; }
-}
-
-/* ===== SKILLS ===== */
-
-.skills-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:16px;
-}
-
-.skill-cell{
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-radius:var(--radius-m);
-  padding:24px 22px;
-  position:relative;
-  overflow:hidden;
-  transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease;
-}
-
-.skill-cell::before{
-  content:"";
-  position:absolute;
-  top:0; left:0; right:0;
-  height:3px;
-  background:linear-gradient(90deg, var(--mint), var(--coral));
-  transform:scaleX(0);
-  transform-origin:left;
-  transition:transform .3s ease;
-}
-
-.skill-cell:hover{
-  transform:translateY(-5px);
-  border-color:var(--mint);
-  box-shadow:0 16px 32px rgba(232,160,189,0.14);
-}
-
+/* SKILLS */
+.skills-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+.skill-cell{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-m);padding:24px 22px;position:relative;overflow:hidden;transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease;}
+.skill-cell::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg, var(--mint), var(--coral));transform:scaleX(0);transform-origin:left;transition:transform .3s ease;}
+.skill-cell:hover{transform:translateY(-5px);border-color:var(--mint);box-shadow:0 16px 32px rgba(232,160,189,0.14);}
 .skill-cell:hover::before{ transform:scaleX(1); }
-
-.skill-icon{
-  font-size:22px;
-  margin-bottom:12px;
-  display:block;
-}
-
+.skill-icon{ font-size:22px; margin-bottom:12px; display:block; }
 .skill-cell h4{ font-size:14px; color:var(--mint); margin-bottom:10px; }
 .skill-cell p{ color:var(--muted); font-size:13.5px; line-height:1.6; }
-
-@media (max-width:980px){
-  .skills-grid{ grid-template-columns:1fr 1fr; }
-}
-@media (max-width:560px){
-  .skills-grid{ grid-template-columns:1fr; }
-}
-
+@media (max-width:980px){ .skills-grid{ grid-template-columns:1fr 1fr; } }
+@media (max-width:560px){ .skills-grid{ grid-template-columns:1fr; } .skill-cell[style]{grid-column:auto !important;} }
 .tag-row{ display:flex; flex-wrap:wrap; gap:10px; margin-top:36px; }
+.tag-row span{font-family:'Space Grotesk',sans-serif;font-size:13px;border:1px solid var(--line);padding:8px 14px;border-radius:999px;color:var(--text);transition:border-color .2s ease, color .2s ease;}
+.tag-row span:hover{ border-color:var(--mint); color:var(--mint); }
 
-.tag-row span{
-  font-family:'Space Grotesk',sans-serif;
-  font-size:13px;
-  border:1px solid var(--line);
-  padding:8px 14px;
-  border-radius:999px;
-  color:var(--text);
-  transition:border-color .2s ease, color .2s ease;
-}
-
-.tag-row span:hover{
-  border-color:var(--mint);
-  color:var(--mint);
-}
-
-/* ===== PROJECTS (auto-scrolling phone mockups) ===== */
-
-.projects-section-inner{
-  overflow:hidden;
-  position:relative;
-  -webkit-mask-image:linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
-  mask-image:linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
-}
-
-.project-scroll{
-  display:flex;
-  gap:22px;
-  width:max-content;
-  animation:projectScroll 38s linear infinite;
-}
-
-.projects-section-inner:hover .project-scroll{
-  animation-play-state:paused;
-}
-
-@keyframes projectScroll{
-  0%{ transform:translateX(0); }
-  100%{ transform:translateX(-50%); }
-}
-
-@media (prefers-reduced-motion: reduce){
-  .project-scroll{ animation:none; }
-}
-
-.project-card{
-  flex:0 0 260px;
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-radius:var(--radius-m);
-  padding:14px;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-}
-
-.project-phone{
-  height:320px;
-  width:auto;
-  aspect-ratio:9/19.5;
-  background:#14101A;
-  border:6px solid #14101A;
-  border-radius:24px;
-  position:relative;
-  overflow:hidden;
-  box-shadow:0 16px 36px rgba(0,0,0,0.45);
-}
-
-.project-phone::before{
-  content:"";
-  position:absolute;
-  top:7px; left:50%;
-  transform:translateX(-50%);
-  width:40px; height:5px;
-  background:#14101A;
-  border-radius:4px;
-  z-index:2;
-}
-
-.project-phone img{
-  width:100%; height:100%;
-  object-fit:cover;
-  display:block;
-  background:var(--surface-2);
-}
-
+/* PROJECTS (auto-scrolling phone mockups) */
+.projects-section-inner{overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);mask-image:linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);}
+.project-scroll{display:flex;gap:22px;width:max-content;animation:projectScroll 38s linear infinite;}
+.projects-section-inner:hover .project-scroll{ animation-play-state:paused; }
+@keyframes projectScroll{ 0%{ transform:translateX(0); } 100%{ transform:translateX(-50%); } }
+@media (prefers-reduced-motion: reduce){ .project-scroll{ animation:none; } }
+.project-card{flex:0 0 260px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-m);padding:14px;display:flex;flex-direction:column;align-items:center;cursor:pointer;transition:transform .2s, border-color .2s, box-shadow .2s;}
+.project-card:hover{ transform:translateY(-4px); }
+.project-card.active{ border-color:var(--mint); box-shadow:0 14px 32px rgba(232,160,189,0.28); }
+.project-phone{height:320px;width:auto;aspect-ratio:9/19.5;background:#14101A;border:6px solid #14101A;border-radius:24px;position:relative;overflow:hidden;box-shadow:0 16px 36px rgba(0,0,0,0.45);}
+.project-phone::before{content:"";position:absolute;top:7px;left:50%;transform:translateX(-50%);width:40px;height:5px;background:#14101A;border-radius:4px;z-index:2;}
+.project-phone img{width:100%;height:100%;object-fit:cover;display:block;background:var(--surface-2);}
 .project-card.tablet{ flex-basis:460px; }
-
-.project-phone.ipad{
-  height:320px;
-  aspect-ratio:4/3;
-  border-radius:18px;
-  border-width:10px;
-}
-
-.project-phone.ipad::before{
-  top:50%;
-  left:auto;
-  right:6px;
-  transform:translateY(-50%);
-  width:5px; height:5px;
-  border-radius:50%;
-}
-
+.project-phone.ipad{height:320px;aspect-ratio:4/3;border-radius:18px;border-width:10px;}
+.project-phone.ipad::before{top:50%;left:auto;right:6px;transform:translateY(-50%);width:5px;height:5px;border-radius:50%;}
 .project-card .pc-body{ padding:12px 4px 2px; width:100%; text-align:center; }
 .project-card h3{ font-size:14.5px; margin-bottom:4px; }
 .project-card p{ font-size:12px; color:var(--muted); line-height:1.5; margin-top:4px; }
 .project-card p a{ color:var(--mint); text-decoration:none; }
 .project-card p a:hover{ text-decoration:underline; }
+.pc-hint{ display:block; margin-top:6px; font-size:11px; color:var(--mint); font-weight:600; }
 
-/* ===== OFFICIAL RECOGNITION ===== */
+/* PROJECT DETAIL PANEL */
+.detail-panel{margin-top:44px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-l);display:grid;grid-template-columns:minmax(220px,320px) 1fr;overflow:hidden;scroll-margin-top:90px;}
+.dp-shot{background:linear-gradient(135deg,#2D2138,#E8A0BD 140%);display:flex;align-items:center;justify-content:center;padding:28px 20px;}
+.dp-shot img{max-width:100%;max-height:440px;border-radius:24px;border:6px solid #14101A;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.4);}
+.dp-info{ padding:32px 34px; display:flex; flex-direction:column; gap:12px; }
+.dp-info h3{ font-size:26px; }
+.dp-info p{ color:var(--text); }
+.dp-info h4{ font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--mint); margin-top:8px; }
+.dp-info ul{ margin:0; padding-left:20px; color:var(--muted); }
+.dp-info li{ margin-bottom:5px; }
+.dp-info li::marker{ color:var(--mint); }
+.dp-chips{ display:flex; flex-wrap:wrap; gap:8px; }
+.dp-chips span{font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);color:var(--text);}
+.dp-links{ display:flex; flex-wrap:wrap; gap:10px; margin-top:6px; }
+.dp-links a{text-decoration:none;font-size:13px;font-weight:600;padding:10px 20px;border-radius:999px;background:var(--mint);color:#2A1522;transition:transform .2s;}
+.dp-links a:hover{ transform:translateY(-2px); }
+.detail-panel.fade{ animation:dpIn .35s ease; }
+@keyframes dpIn{ from{opacity:0; transform:translateY(12px);} to{opacity:1; transform:none;} }
+@media (max-width:760px){ .detail-panel{ grid-template-columns:1fr; } .dp-info{ padding:24px 20px; } .dp-shot img{ max-height:340px; } }
 
-.recognition-badge{
-  display:flex;
-  align-items:center;
-  gap:26px;
-  background:linear-gradient(120deg, rgba(232,160,189,0.10), rgba(227,183,120,0.08));
-  border:1px solid var(--mint);
-  border-radius:var(--radius-l);
-  padding:32px 36px;
-}
-
-.recognition-icon{
-  font-size:44px;
-  flex-shrink:0;
-  width:80px; height:80px;
-  border-radius:50%;
-  background:var(--surface-2);
-  border:1px solid var(--line);
-  display:flex; align-items:center; justify-content:center;
-}
-
-.recognition-label{
-  font-family:'Space Grotesk',sans-serif;
-  font-size:12px;
-  font-weight:600;
-  letter-spacing:0.08em;
-  text-transform:uppercase;
-  color:var(--coral);
-  margin-bottom:6px;
-}
-
+/* RECOGNITION */
+.recognition-badge{display:flex;align-items:center;gap:26px;background:linear-gradient(120deg, rgba(232,160,189,0.10), rgba(227,183,120,0.08));border:1px solid var(--mint);border-radius:var(--radius-l);padding:32px 36px;}
+.recognition-icon{font-size:44px;flex-shrink:0;width:80px;height:80px;border-radius:50%;background:var(--surface-2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;}
+.recognition-label{font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--coral);margin-bottom:6px;}
 .recognition-text h3{ font-size:22px; margin-bottom:8px; }
 .recognition-text p{ color:var(--muted); font-size:14.5px; max-width:640px; }
+@media (max-width:700px){ .recognition-badge{ flex-direction:column; text-align:center; padding:28px 24px; } }
 
-@media (max-width:700px){
-  .recognition-badge{ flex-direction:column; text-align:center; padding:28px 24px; }
-}
-
-/* ===== WHY ===== */
-
-.why-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:20px;
-}
-
-.why-card{
-  padding:26px 22px;
-  border:1px solid var(--line);
-  border-radius:var(--radius-m);
-}
-
+/* WHY */
+.why-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+.why-card{ padding:26px 22px; border:1px solid var(--line); border-radius:var(--radius-m); }
 .why-card h3{ font-size:16px; color:var(--mint); margin-bottom:8px; }
 .why-card p{ color:var(--muted); font-size:14px; }
-
 @media (max-width:860px){ .why-grid{ grid-template-columns:1fr 1fr; } }
 @media (max-width:520px){ .why-grid{ grid-template-columns:1fr; } }
 
-/* ===== REVIEWS ===== */
-
-.review-scroll{
-  display:flex; gap:22px; overflow-x:auto; padding:10px 4px 20px;
-  scroll-snap-type:x proximity;
-}
-
-.review-card{
-  flex:0 0 300px;
-  scroll-snap-align:start;
-  background:linear-gradient(160deg, var(--surface-2), var(--surface));
-  border:1px solid var(--line);
-  border-radius:var(--radius-m);
-  padding:26px;
-  position:relative;
-  overflow:hidden;
-  transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
-}
-
-.review-card:nth-child(even){
-  background:linear-gradient(160deg, #2E2338, var(--surface));
-}
-
-.review-card::before{
-  content:"\201C";
-  position:absolute;
-  top:-18px; right:14px;
-  font-family:'Space Grotesk',sans-serif;
-  font-size:110px;
-  font-weight:700;
-  color:var(--mint);
-  opacity:0.14;
-  line-height:1;
-  pointer-events:none;
-}
-
-.review-card:hover{
-  transform:translateY(-6px);
-  border-color:var(--mint);
-  box-shadow:0 20px 40px rgba(232,160,189,0.15);
-}
-
-.review-stars{
-  color:var(--coral);
-  font-size:14px;
-  letter-spacing:2px;
-  margin-bottom:14px;
-}
-
+/* REVIEWS */
+.review-scroll{display:flex;gap:22px;overflow-x:auto;padding:10px 4px 20px;scroll-snap-type:x proximity;}
+.review-card{flex:0 0 300px;scroll-snap-align:start;background:linear-gradient(160deg, var(--surface-2), var(--surface));border:1px solid var(--line);border-radius:var(--radius-m);padding:26px;position:relative;overflow:hidden;transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;}
+.review-card:nth-child(even){ background:linear-gradient(160deg, #2E2338, var(--surface)); }
+.review-card::before{content:"\201C";position:absolute;top:-18px;right:14px;font-family:'Space Grotesk',sans-serif;font-size:110px;font-weight:700;color:var(--mint);opacity:0.14;line-height:1;pointer-events:none;}
+.review-card:hover{transform:translateY(-6px);border-color:var(--mint);box-shadow:0 20px 40px rgba(232,160,189,0.15);}
+.review-stars{ color:var(--coral); font-size:14px; letter-spacing:2px; margin-bottom:14px; }
 .review-card p{ color:#E4D8E0; margin-bottom:18px; font-size:14.5px; position:relative; z-index:1; }
-
 .review-footer{ display:flex; align-items:center; gap:10px; }
-
-.review-avatar{
-  width:34px; height:34px;
-  border-radius:50%;
-  background:linear-gradient(135deg, var(--mint), var(--coral));
-  color:#2A1522;
-  font-family:'Space Grotesk',sans-serif;
-  font-weight:700;
-  font-size:13px;
-  display:flex; align-items:center; justify-content:center;
-  flex-shrink:0;
-}
-
+.review-avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg, var(--mint), var(--coral));color:#2A1522;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
 .review-card span{ font-size:13px; color:var(--muted); }
 
-/* ===== CONTACT ===== */
-
-.contact-band{
-  border-top:1px solid var(--line);
-  padding:90px 0;
-  text-align:center;
-}
-
+/* CONTACT */
+.contact-band{ border-top:1px solid var(--line); padding:90px 0; text-align:center; }
 .contact-band h2{ font-size:34px; margin-bottom:14px; }
 .contact-band p{ color:var(--muted); margin-bottom:30px; }
-
-footer{
-  text-align:center;
-  padding:28px 0;
-  color:var(--muted);
-  font-size:13px;
-  border-top:1px solid var(--line);
-}
-
+footer{text-align:center;padding:28px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line);}
 </style>
 </head>
 
@@ -653,29 +212,25 @@ footer{
 <header class="hero">
   <div class="wrap">
     <div class="hero-text">
-      <div class="eyebrow-role">Flutter Developer &amp; Software Engineer</div>
-      <h1>Hi, I'm Fatema<br>Akhter Koli</h1>
-      <p class="pitch">3.8+ years building production-grade Android &amp; iOS apps with clean architecture, thoughtful UI, and 99.9% crash-free releases. Open to remote and onsite opportunities worldwide.</p>
-
+      <div class="eyebrow-role">Mobile App Developer</div>
+      <h1>Hi, I'm Fatema Koli</h1>
+      <div class="hero-tags"><span>Flutter</span><span>Kotlin</span><span>Swift</span></div>
+      <p class="pitch">Nearly 5 years of professional experience building production-grade Android &amp; iOS apps with clean architecture, thoughtful UI, and 99.9% crash-free releases. Open to remote and onsite opportunities worldwide.</p>
       <div class="cta-row">
         <a href="#contact" class="btn primary">Hire Me</a>
         <a href="https://raw.githubusercontent.com/Mosh-Fatema-Koli/Mosh-Fatema-Koli.github.io/main/Fatema_Koli_(CV).pdf" class="btn ghost">Download CV</a>
       </div>
-
       <div class="social-row">
         <a href="https://www.linkedin.com/in/mosh-fatema-akhter-koli/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/Mosh-Fatema-Koli" target="_blank" rel="noopener">GitHub</a>
-        <a href="mailto:fatemakoli58@gmail.com" target="_blank" rel="noopener">Mail</a>
+        <a href="mailto:kolifatema25@gmail.com" target="_blank" rel="noopener">Mail</a>
       </div>
     </div>
-
     <div class="phone-stage">
-      <div class="phone">
-        <img src="images/Image.jpeg" alt="Portrait of Fatema Akhter Koli">
-      </div>
+      <div class="phone"><img src="images/Image.jpeg" alt="Portrait of Fatema Akhter Koli"></div>
       <div class="chip c1"><div class="num">10+</div><div class="label">Apps shipped</div></div>
       <div class="chip c2"><div class="num">99.9%</div><div class="label">Crash-free</div></div>
-      <div class="chip c3"><div class="num">3.8+</div><div class="label">Years experience</div></div>
+      <div class="chip c3"><div class="num">~5</div><div class="label">Years experience</div></div>
     </div>
   </div>
 </header>
@@ -684,50 +239,35 @@ footer{
 <section id="about" class="section section-light">
   <div class="wrap about-grid">
     <div>
-      <div class="section-head">
-        <h2>About Me</h2>
-      </div>
-      <p>
-        Flutter Developer &amp; Software Engineer with <strong>3.8+ years</strong> of experience building scalable, high-performance mobile solutions for global organizations.
-      </p>
-      <p>
-        Core expertise in Flutter and Dart, with strong knowledge of Clean Architecture and state management using BLoC, Cubit, GetX, Riverpod, and Provider.
-      </p>
-      <p>
-        Delivered 10+ production-ready cross-platform applications, mentoring junior developers and interns while conducting code reviews and supporting team knowledge sharing.
-      </p>
-      <p>
-        Recognized with the <strong>Best New Recruit Award (2023)</strong> at Save the Children International for technical contributions and collaborative leadership in Agile/Scrum environments.
-      </p>
+      <div class="section-head"><h2>About Me</h2></div>
+      <p>Flutter Developer &amp; Software Engineer with <strong>nearly 5 years of professional experience</strong> building scalable, high-performance mobile solutions for global organizations.</p>
+      <p>Core expertise in Flutter and Dart, with strong knowledge of Clean Architecture and state management using BLoC, Cubit, GetX, Riverpod, and Provider.</p>
+      <p>Delivered 10+ production-ready cross-platform applications, mentoring junior developers and interns while conducting code reviews and supporting team knowledge sharing.</p>
+      <p>Recognized with the <strong>Best New Recruit Award (2023)</strong> at Save the Children International for technical contributions and collaborative leadership in Agile/Scrum environments.</p>
     </div>
-
     <div class="stat-list">
       <div class="stat-row"><span class="num">10+</span><span class="label">Production-ready cross-platform apps delivered</span></div>
-      <div class="stat-row"><span class="num">3.8+</span><span class="label">Years of end-to-end mobile development experience</span></div>
+      <div class="stat-row"><span class="num">Nearly 5 </span><span class="label">Years of end-to-end mobile development experience</span></div>
       <div class="stat-row"><span class="num">3.64</span><span class="label">CGPA (out of 4.00), BSc in Computer Science &amp; Engineering</span></div>
       <div class="stat-row"><span class="num">2023</span><span class="label">Best New Recruit Award, Save the Children International</span></div>
     </div>
   </div>
 </section>
 
-<!-- SKILLS (moved to directly follow About Me) -->
+<!-- SKILLS -->
 <section id="skills" class="section">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Technical Skills</h2>
-    </div>
-
+    <div class="section-head"><h2>Technical Skills</h2></div>
     <div class="skills-grid">
       <div class="skill-cell"><span class="skill-icon">📱</span><h4>Mobile Application Development</h4><p>Flutter (Android &amp; iOS), Dart, Kotlin, Swift</p></div>
       <div class="skill-cell"><span class="skill-icon">🔄</span><h4>State Management</h4><p>BLoC, Riverpod, Provider, GetX</p></div>
-      <div class="skill-cell"><span class="skill-icon">🔌</span><h4>Backend</h4><p>REST APIs, GraphQL, Firebase</p></div>
+      <div class="skill-cell"><span class="skill-icon">🔌</span><h4>Backend</h4><p>REST APIs (.NET &amp; Laravel), GraphQL, Firebase</p></div>
       <div class="skill-cell"><span class="skill-icon">🗄️</span><h4>Database</h4><p>SQLite, Hive, Firestore</p></div>
       <div class="skill-cell"><span class="skill-icon">🏗️</span><h4>Architecture &amp; UI</h4><p>Responsive Design, Clean Architecture</p></div>
       <div class="skill-cell" style="grid-column:span 2;"><span class="skill-icon">🤖</span><h4>AI Engineering (Foundation Level)</h4><p>Python, Machine Learning, Deep Learning, NLP, LLMs, Prompt Engineering, RAG, AI Agents, LangChain, Vector Databases, OpenAI API</p></div>
       <div class="skill-cell"><span class="skill-icon">🛠️</span><h4>Tools</h4><p>Git, GitHub Actions, Jira</p></div>
       <div class="skill-cell"><span class="skill-icon">💬</span><h4>Languages</h4><p>Dart, Python, Swift, C/C++</p></div>
     </div>
-
     <div class="tag-row">
       <span>Flutter</span><span>Dart</span><span>BLoC</span><span>GetX</span><span>Riverpod</span><span>Provider</span>
       <span>Firebase</span><span>GraphQL</span><span>SQLite</span><span>Kotlin</span><span>Swift</span>
@@ -739,9 +279,7 @@ footer{
 <!-- EXPERIENCE -->
 <section id="experience" class="section section-light">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Work Experience</h2>
-    </div>
+    <div class="section-head"><h2>Work Experience</h2></div>
 
     <div class="exp-item">
       <div class="exp-meta">
@@ -764,9 +302,9 @@ footer{
 
     <div class="exp-item">
       <div class="exp-meta">
-        <h3>Jr. Programmer</h3>
+        <h3>Programmer</h3>
         <h4>Instasure</h4>
-        <span>Full-time &middot; Feb 2023 &ndash; Nov 2023<br>Banani &middot; On-site</span>
+        <span>Full-time &middot; Feb 2022 &ndash; Nov 2023<br>Banani &middot; On-site</span>
       </div>
       <div class="exp-body">
         <p>Delivered two production-grade Flutter applications, Instasure and iFlex, in the digital insurance and mobile recharge space, ensuring smooth performance and consistent UX across Android and iOS.</p>
@@ -786,9 +324,7 @@ footer{
 <!-- EDUCATION -->
 <section class="section">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Education</h2>
-    </div>
+    <div class="section-head"><h2>Education</h2></div>
     <div class="exp-item" style="border-top:none; padding-top:0;">
       <div class="exp-meta">
         <h3>BSc in CSE</h3>
@@ -798,7 +334,7 @@ footer{
       <div class="exp-body">
         <p>Bachelor of Science in Computer Science &amp; Engineering, Dhaka, Bangladesh. CGPA: 3.64 / 4.00</p>
         <ul>
-          <li>AI &amp; Machine Learning Bootcamp (Ongoing): Python, TensorFlow, Neural Networks</li>
+          <li>AI &amp; Machine Learning Bootcamp : Python, TensorFlow, Neural Networks</li>
           <li>BASIS Mobile App Development Program: Flutter Development</li>
         </ul>
       </div>
@@ -811,141 +347,68 @@ footer{
   <div class="wrap">
     <div class="section-head">
       <h2>Mobile Applications</h2>
-      <p>A selection of production apps I've shipped across NGO, fintech, and logistics domains.</p>
+      <p>A selection of production apps I've shipped across NGO, fintech, and logistics domains. Click an app to see its details below.</p>
     </div>
   </div>
 
   <div class="projects-section-inner">
-    <div class="project-scroll">
-
-      <!-- set 1 -->
+    <div class="project-scroll" id="project-scroll">
+      <!-- set 1 (set 2 for the seamless loop is cloned by the script below) -->
       <div class="project-card">
         <div class="project-phone"><img src="images/stay_safe.png" alt="Stay Safe app screenshot"></div>
-        <div class="pc-body">
-          <h3>Stay Safe</h3>
-          <p>Safety alert app for emergency assistance.</p>
-          <p><a href="https://play.google.com/store/apps/details?id=com.scibd.scigss" target="_blank" rel="noopener">Play Store</a> || <a href="https://apps.apple.com/us/app/stay-safe-sci/id6708233900" target="_blank" rel="noopener">App Store</a></p>
-        </div>
+        <div class="pc-body"><h3>Stay Safe</h3><p>Safety alert app for emergency assistance.</p>
+          <p><a href="https://play.google.com/store/apps/details?id=com.scibd.scigss" target="_blank" rel="noopener">Play Store</a> || <a href="https://apps.apple.com/us/app/staysafe-sci/id6708233900" target="_blank" rel="noopener">App Store</a></p></div>
       </div>
       <div class="project-card">
         <div class="project-phone"><img src="images/hrm.png" alt="Ondesk app screenshot"></div>
-        <div class="pc-body">
-          <h3>Ondesk (HRM)</h3>
-          <p>Workforce management: attendance, leave, room booking.</p>
-          <p><a href="https://play.google.com/store/apps/details?id=com.sci.techhub.ondesk" target="_blank" rel="noopener">Play Store</a> || <a href="https://apps.apple.com/us/app/ondesk-hrm-sci/id6738484140" target="_blank" rel="noopener">App Store</a></p>
-        </div>
+        <div class="pc-body"><h3>Ondesk (HRM)</h3><p>Workforce management: attendance, leave, room booking.</p>
+          <p>SCI &amp; Tech Hub editions</p></div>
       </div>
       <div class="project-card">
         <div class="project-phone"><img src="images/your_voice.png" alt="Your Voice app screenshot"></div>
-        <div class="pc-body">
-          <h3>Your Voice</h3>
-          <p>Child-friendly multi-language feedback app.</p>
-          <p><a href="https://play.google.com/store/apps/details?id=com.techhub.bangladesh.scibd.your_voice&hl=en" target="_blank" rel="noopener">Play Store</a> || <a href="https://apps.apple.com/bb/app/your-voice-sci/id6738484140" target="_blank" rel="noopener">App Store</a></p>
-        </div>
+        <div class="pc-body"><h3>Your Voice</h3><p>Child-friendly multi-language feedback app.</p>
+          <p><a href="https://play.google.com/store/apps/details?id=com.techhub.bangladesh.scibd.your_voice" target="_blank" rel="noopener">Play Store</a> || <a href="https://apps.apple.com/us/app/your-voice-sci/id6738484140" target="_blank" rel="noopener">App Store</a></p></div>
       </div>
       <div class="project-card tablet">
         <div class="project-phone ipad"><img src="images/bow.png" alt="Boxes of Wonder app screenshot"></div>
-        <div class="pc-body">
-          <h3>Boxes of Wonder</h3>
-          <p>Multi-language kids learning app.</p>
-          <p><a href="https://play.google.com/store/apps/details?id=com.sci.bow" target="_blank" rel="noopener">Play Store</a></p>
-        </div>
+        <div class="pc-body"><h3>Boxes of Wonder</h3><p>Multi-language kids learning app.</p>
+          <p><a href="https://play.google.com/store/apps/details?id=com.sci.bow" target="_blank" rel="noopener">Play Store</a></p></div>
       </div>
       <div class="project-card">
         <div class="project-phone"><img src="images/frm.png" alt="Feedback Response Mechanism screenshot"></div>
-        <div class="pc-body">
-          <h3>Feedback Response Mechanism</h3>
-          <p>Offline/online feedback tracking.</p>
-          <p><a href="https://play.google.com/store/apps/details?id=feedback.response.mechanism.savethechildren" target="_blank" rel="noopener">Play Store</a></p>
-        </div>
+        <div class="pc-body"><h3>Feedback Response Mechanism</h3><p>Offline/online feedback tracking.</p>
+          <p><a href="https://play.google.com/store/apps/details?id=com.techhub.bangladesh.scibd.frm" target="_blank" rel="noopener">Play Store</a></p></div>
       </div>
       <div class="project-card">
         <div class="project-phone"><img src="images/instasure.png" alt="Instasure app screenshot"></div>
-        <div class="pc-body">
-          <h3>Instasure</h3>
-          <p>Customer insurance management app.</p>
-          <p><a href="https://play.google.com/store/apps/details?id=com.instasure" target="_blank" rel="noopener">Play Store</a></p>
-        </div>
+        <div class="pc-body"><h3>Instasure</h3><p>Customer insurance management app.</p>
+          <p><a href="https://play.google.com/store/apps/details?id=com.instasure" target="_blank" rel="noopener">Play Store</a></p></div>
       </div>
       <div class="project-card">
         <div class="project-phone"><img src="images/mcva.png" alt="MCVA app screenshot"></div>
-        <div class="pc-body">
-          <h3>MCVA App</h3>
-          <p>Mobile app for managing cash distribution.</p>
-        </div>
+        <div class="pc-body"><h3>MCVA App</h3><p>Mobile app for managing cash distribution.</p></div>
       </div>
       <div class="project-card">
         <div class="project-phone"><img src="images/scms.png" alt="Supply Chain Management app screenshot"></div>
-        <div class="pc-body">
-          <h3>Supply Chain Management</h3>
-          <p>Logistics app for tracking shipments, inventory, and deliveries.</p>
-        </div>
+        <div class="pc-body"><h3>Supply Chain Management</h3><p>Logistics app for tracking shipments, inventory, and deliveries.</p></div>
       </div>
+    </div>
+  </div>
 
-      <!-- set 2 (duplicate for seamless loop) -->
-      <div class="project-card" aria-hidden="true">
-        <div class="project-phone"><img src="images/stay_safe.png" alt=""></div>
-        <div class="pc-body">
-          <h3>Stay Safe</h3>
-          <p>Safety alert app for emergency assistance.</p>
-          <p><a href="https://play.google.com/store/apps/details?id=com.scibd.scigss" target="_blank" rel="noopener">Play Store</a> || <a href="https://apps.apple.com/us/app/stay-safe-sci/id6708233900" target="_blank" rel="noopener">App Store</a></p>
-        </div>
+  <!-- DETAIL PANEL -->
+  <div class="wrap">
+    <div class="detail-panel" id="detail">
+      <div class="dp-shot"><img id="dp-img" src="" alt=""></div>
+      <div class="dp-info">
+        <h3 id="dp-title"></h3>
+        <p id="dp-desc"></p>
+        <div id="dp-feat"></div>
+        <h4>Tech Used</h4>
+        <div class="dp-chips" id="dp-tech"></div>
+        <h4>My Role</h4>
+        <p id="dp-role"></p>
+        <div class="dp-links" id="dp-links"></div>
       </div>
-      <div class="project-card" aria-hidden="true">
-        <div class="project-phone"><img src="images/hrm.png" alt=""></div>
-        <div class="pc-body">
-          <h3>Ondesk (HRM)</h3>
-          <p>Workforce management: attendance, leave, room booking.</p>
-          <p><a href="https://play.google.com/store/apps/details?id=com.sci.techhub.ondesk" target="_blank" rel="noopener">Play Store</a> || <a href="https://apps.apple.com/us/app/ondesk-hrm-sci/id6738484140" target="_blank" rel="noopener">App Store</a></p>
-        </div>
-      </div>
-      <div class="project-card" aria-hidden="true">
-        <div class="project-phone"><img src="images/your_voice.png" alt=""></div>
-        <div class="pc-body">
-          <h3>Your Voice</h3>
-          <p>Child-friendly multi-language feedback app.</p>
-          <p><a href="https://play.google.com/store/apps/details?id=com.techhub.bangladesh.scibd.your_voice&hl=en" target="_blank" rel="noopener">Play Store</a> || <a href="https://apps.apple.com/bb/app/your-voice-sci/id6738484140" target="_blank" rel="noopener">App Store</a></p>
-        </div>
-      </div>
-      <div class="project-card tablet" aria-hidden="true">
-        <div class="project-phone ipad"><img src="images/bow.png" alt=""></div>
-        <div class="pc-body">
-          <h3>Boxes of Wonder</h3>
-          <p>Multi-language kids learning app.</p>
-          <p><a href="https://play.google.com/store/apps/details?id=com.sci.bow" target="_blank" rel="noopener">Play Store</a></p>
-        </div>
-      </div>
-      <div class="project-card" aria-hidden="true">
-        <div class="project-phone"><img src="images/frm.png" alt=""></div>
-        <div class="pc-body">
-          <h3>Feedback Response Mechanism</h3>
-          <p>Offline/online feedback tracking.</p>
-          <p><a href="https://play.google.com/store/apps/details?id=feedback.response.mechanism.savethechildren" target="_blank" rel="noopener">Play Store</a></p>
-        </div>
-      </div>
-      <div class="project-card" aria-hidden="true">
-        <div class="project-phone"><img src="images/instasure.png" alt=""></div>
-        <div class="pc-body">
-          <h3>Instasure</h3>
-          <p>Customer insurance management app.</p>
-          <p><a href="https://play.google.com/store/apps/details?id=com.instasure" target="_blank" rel="noopener">Play Store</a></p>
-        </div>
-      </div>
-      <div class="project-card" aria-hidden="true">
-        <div class="project-phone"><img src="images/mcva.png" alt=""></div>
-        <div class="pc-body">
-          <h3>MCVA App</h3>
-          <p>Mobile app for managing cash distribution.</p>
-        </div>
-      </div>
-      <div class="project-card" aria-hidden="true">
-        <div class="project-phone"><img src="images/scms.png" alt=""></div>
-        <div class="pc-body">
-          <h3>Supply Chain Management</h3>
-          <p>Logistics app for tracking shipments, inventory, and deliveries.</p>
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
@@ -953,9 +416,7 @@ footer{
 <!-- WHY -->
 <section id="why" class="section">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Why Hire Me</h2>
-    </div>
+    <div class="section-head"><h2>Why Hire Me</h2></div>
     <div class="why-grid">
       <div class="why-card"><h3>Production Experience</h3><p>Real-world applications used globally.</p></div>
       <div class="why-card"><h3>Clean Architecture</h3><p>Expert in scalable Flutter architecture.</p></div>
@@ -982,25 +443,11 @@ footer{
 <!-- REVIEWS -->
 <section class="section">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Client Reviews</h2>
-    </div>
+    <div class="section-head"><h2>Client Reviews</h2></div>
     <div class="review-scroll">
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <p>"Fatema delivered our Flutter application perfectly with clean architecture."</p>
-        <div class="review-footer"><div class="review-avatar">NG</div><span>NGO Project Client</span></div>
-      </div>
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <p>"Very professional developer. Communication was excellent and delivery was fast."</p>
-        <div class="review-footer"><div class="review-avatar">PM</div><span>Product Manager</span></div>
-      </div>
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <p>"One of the best Flutter developers we worked with. Highly recommended."</p>
-        <div class="review-footer"><div class="review-avatar">MB</div><span>Mobile App Client</span></div>
-      </div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p>"Fatema delivered our Flutter application perfectly with clean architecture."</p><div class="review-footer"><div class="review-avatar">NG</div><span>NGO Project Client</span></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p>"Very professional developer. Communication was excellent and delivery was fast."</p><div class="review-footer"><div class="review-avatar">PM</div><span>Product Manager</span></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p>"One of the best Flutter developers we worked with. Highly recommended."</p><div class="review-footer"><div class="review-avatar">MB</div><span>Mobile App Client</span></div></div>
     </div>
   </div>
 </section>
@@ -1010,11 +457,102 @@ footer{
   <div class="wrap">
     <h2>Work With Me</h2>
     <p>Looking for a Flutter developer to build your mobile app?</p>
-    <a href="mailto:fatemakoli58@gmail.com" class="btn primary">Contact Me</a>
+    <a href="mailto:kolifatema25@gmail.com" class="btn primary">Contact Me</a>
   </div>
 </section>
 
 <footer>© 2026 Fatema Akhter Koli</footer>
+
+<script>
+(function(){
+  var GP='https://play.google.com/store/apps/details?id=';
+  var D={
+    "Stay Safe":{
+      desc:"A safety alert app that helps staff get emergency assistance quickly. It sends location-based alerts and real-time safety notifications, including geofence warnings when a user enters a risk area.",
+      feat:["One-tap emergency assistance","Location-based safety alerts","Real-time safety notifications","Maps and geofencing"],
+      tech:["Flutter","Firebase","FCM","Google Maps",".NET REST API"],
+      role:"Developed and maintained the app on Android and iOS.",
+      links:[["Google Play",GP+"com.scibd.scigss"],["App Store","https://apps.apple.com/us/app/staysafe-sci/id6708233900"]]
+    },
+    "Ondesk (HRM)":{
+      desc:"HR and workforce management apps for SCI and Tech Hub staff. Employees mark attendance, apply for leave, book meeting rooms, submit travel requests and browse vacancies.",
+      feat:["Employee attendance","Leave management","Meeting room booking","Travel requests","Vacancy management"],
+      tech:["Flutter","Firebase",".NET REST API","App Flavors"],
+      role:"Developed and maintained two HRM apps (SCI and Tech Hub) from one codebase.",
+      links:[["SCI - Google Play",GP+"com.sci.techhub.ondesk.sci"],["SCI - App Store","https://apps.apple.com/us/app/ondesk-sci/id6818031566"],["Tech Hub - Google Play",GP+"com.sci.techhub.ondesk"],["Tech Hub - App Store","https://apps.apple.com/us/app/ondesk-bth/id6818030121"]]
+    },
+    "Your Voice":{
+      desc:"A child-friendly feedback app where children share opinions in their own language through simple, interactive response screens.",
+      feat:["Child-friendly interface","Multi-language support","Interactive response screens"],
+      tech:["Flutter","Firebase",".NET REST API","Localization"],
+      role:"Developed the full application for Android and iOS.",
+      links:[["Google Play",GP+"com.techhub.bangladesh.scibd.your_voice"],["App Store","https://apps.apple.com/us/app/your-voice-sci/id6738484140"]]
+    },
+    "Boxes of Wonder":{
+      desc:"A multilingual learning app for children, designed for tablets, with interactive animations, avatar creation and a digital painting tool.",
+      feat:["Interactive animations","Avatar creation","Digital painting","Multi-language support"],
+      tech:["Flutter",".NET REST API","Animations","Custom Painter","Localization"],
+      role:"Developed the multilingual educational application.",
+      links:[["Google Play",GP+"com.sci.bow"]]
+    },
+    "Feedback Response Mechanism":{
+      desc:"An online and offline feedback management app for collecting, tracking and managing community feedback. Field staff can work without internet and data syncs when they are back online.",
+      feat:["Online and offline feedback collection","Feedback tracking","Automatic sync when online"],
+      tech:["Flutter","SQLite",".NET REST API","Offline-first"],
+      role:"Developed the application end to end.",
+      links:[["Google Play",GP+"com.techhub.bangladesh.scibd.frm"]]
+    },
+    "Instasure":{
+      desc:"Customer insurance management app.",
+      feat:[],tech:["Flutter","GetX","Laravel REST API"],
+      role:"Developed and maintained the app.",
+      links:[["Google Play",GP+"com.instasure"]]
+    },
+    "MCVA App":{desc:"Mobile app for managing cash distribution.",feat:[],tech:["Flutter",".NET REST API"],role:"Developed the application.",links:[]},
+    "Supply Chain Management":{desc:"Logistics app for tracking shipments, inventory, and deliveries.",feat:[],tech:["Flutter",".NET REST API"],role:"Developed the application.",links:[]}
+  };
+
+  // clone set 1 -> set 2 for the seamless loop
+  var scroll=document.getElementById('project-scroll');
+  [].slice.call(scroll.children).forEach(function(c){
+    var k=c.cloneNode(true);
+    k.setAttribute('aria-hidden','true');
+    scroll.appendChild(k);
+  });
+
+  var cards=[].slice.call(scroll.querySelectorAll('.project-card'));
+  var panel=document.getElementById('detail');
+
+  function show(title,img,doScroll){
+    var d=D[title]; if(!d) return;
+    var im=document.getElementById('dp-img'); im.src=img; im.alt=title+' screenshot';
+    document.getElementById('dp-title').textContent=title;
+    document.getElementById('dp-desc').textContent=d.desc;
+    document.getElementById('dp-role').textContent=d.role;
+    document.getElementById('dp-feat').innerHTML=d.feat.length
+      ? '<h4>Key Features</h4><ul>'+d.feat.map(function(f){return '<li>'+f+'</li>'}).join('')+'</ul>' : '';
+    document.getElementById('dp-tech').innerHTML=d.tech.map(function(t){return '<span>'+t+'</span>'}).join('');
+    document.getElementById('dp-links').innerHTML=d.links.map(function(l){
+      return '<a href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+'</a>'}).join('');
+    cards.forEach(function(c){ c.classList.toggle('active', c.querySelector('h3').textContent===title); });
+    panel.classList.remove('fade'); void panel.offsetWidth; panel.classList.add('fade');
+    if(doScroll) panel.scrollIntoView({behavior:'smooth',block:'nearest'});
+  }
+
+  cards.forEach(function(c){
+    var h=document.createElement('span');
+    h.className='pc-hint'; h.textContent='View details \u2193';
+    c.querySelector('.pc-body').appendChild(h);
+    c.addEventListener('click',function(e){
+      if(e.target.closest('a')) return;
+      show(c.querySelector('h3').textContent, c.querySelector('img').getAttribute('src'), true);
+    });
+  });
+
+  var f=cards[0];
+  show(f.querySelector('h3').textContent, f.querySelector('img').getAttribute('src'), false);
+})();
+</script>
 
 </body>
 </html>
